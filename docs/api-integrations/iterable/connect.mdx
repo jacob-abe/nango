@@ -1,0 +1,33 @@
+---
+title: 'Connect your Iterable project'
+sidebarTitle: 'Connect Iterable'
+description: 'Create an Iterable API key and connect your project to Nango'
+---
+
+## Overview
+
+You need an Iterable project, permission to manage its API keys, and the project's API hostname.
+
+## Step 1: Find your API hostname
+
+Choose the hostname for the data center where Iterable hosts your project. API keys work in the data center where they were created.
+
+| Data center | Project sign-in | API hostname |
+| --- | --- | --- |
+| US | [app.iterable.com](https://app.iterable.com) | `api.iterable.com` |
+| EU | [app.eu.iterable.com](https://app.eu.iterable.com) | `api.eu.iterable.com` |
+
+See [Iterable's data center guide](https://support.iterable.com/hc/en-us/articles/17572750887444-Iterable-s-European-Data-Center-EDC).
+
+## Step 2: Create an API key
+
+1. Open the project in Iterable and go to **Integrations** > **API Keys**.
+2. Select **New API Key** and give the key a name.
+3. Choose **Read-only** for supported read endpoints, including connection verification. Choose **Server-side** if your application needs to call write endpoints or other endpoints outside the Read-only set.
+4. Create the key and copy it before closing the dialog. Iterable displays the full key only once.
+
+See [Iterable's API key guide](https://support.iterable.com/hc/en-us/articles/360043464871-API-Keys) for the permissions each key type grants.
+
+## Step 3: Connect in Nango
+
+Open the Iterable connection form. Select your **API hostname**, paste the key into **API Key**, and submit. Nango verifies the connection by calling `GET /api/channels` in the selected data center.

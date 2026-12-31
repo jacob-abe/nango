@@ -1,0 +1,50 @@
+---
+title: 'Iterable'
+sidebarTitle: 'Iterable'
+description: 'Integrate your application with the Iterable API'
+---
+
+## Quickstart
+
+<Steps>
+    <Step id="create-integration" title="Create the integration">
+    In Nango, go to **Integrations** and select **Configure New Integration**, then choose **Iterable**.
+    </Step>
+
+    <Step id="authorize-iterable" title="Authorize Iterable">
+    Go to **Connections**, choose **Add Test Connection**, and select **Authorize**. Enter the API hostname for your project's data center and your Iterable API key. See the [connection guide](/api-integrations/iterable/connect) to obtain both values.
+    </Step>
+
+    <Step id="call-iterable-api" title="Call the Iterable API">
+    List your Iterable project's channels. Replace the placeholders with your [Nango Environment API key](/reference/backend/http-api/api-keys), integration ID, and connection ID.
+
+    ```bash
+    curl "https://api.nango.dev/proxy/api/channels" \
+      -H "Authorization: Bearer <NANGO-API-KEY>" \
+      -H "Provider-Config-Key: <INTEGRATION-ID>" \
+      -H "Connection-Id: <CONNECTION-ID>"
+    ```
+
+    Check the **Logs** tab in Nango to inspect the request.
+    </Step>
+
+    <Step id="implement-in-app" title="Implement Nango in your app">
+    Follow the [Nango quickstart](/getting-started/quickstart) to add the connection flow to your app.
+    </Step>
+</Steps>
+
+## Iterable integration guides
+
+- [Connect your Iterable project](/api-integrations/iterable/connect)
+- [Iterable API guide](https://support.iterable.com/hc/en-us/articles/41044692130196-Getting-Started-with-Iterable-s-API)
+- [Iterable endpoints and sample payloads](https://support.iterable.com/hc/en-us/articles/204780579-Iterable-API-Endpoints-and-Sample-Payloads)
+
+## API behavior
+
+Nango sends the project key in the `Api-Key` request header. Rate limits vary by endpoint. Iterable returns HTTP `429` when you reach a limit and recommends exponential backoff. Pagination also varies by endpoint. For example, `GET /api/journeys` accepts `page` and `pageSize`. See the [Iterable API guide](https://support.iterable.com/hc/en-us/articles/41044692130196-Getting-Started-with-Iterable-s-API) and [endpoint reference](https://support.iterable.com/hc/en-us/articles/204780579-Iterable-API-Endpoints-and-Sample-Payloads).
+
+## Pre-built syncs and tools
+
+import PreBuiltUseCases from "/snippets/generated/iterable/PreBuiltUseCases.mdx"
+
+<PreBuiltUseCases />

@@ -26995,6 +26995,37 @@ ipstack:
             example: q7d2************************m4k9
             doc_section: '#step-1-copy-your-api-access-key'
 
+iterable:
+    display_name: Iterable
+    categories:
+        - marketing
+    auth_mode: API_KEY
+    proxy:
+        base_url: https://${connectionConfig.hostname}
+        headers:
+            api-key: ${apiKey}
+        verification:
+            method: GET
+            endpoints:
+                - /api/channels
+    docs: https://nango.dev/docs/api-integrations/iterable
+    docs_connect: https://nango.dev/docs/api-integrations/iterable/connect
+    connection_config:
+        hostname:
+            type: string
+            title: API hostname
+            description: Select the API hostname for your Iterable project's data center.
+            enum:
+                - api.iterable.com
+                - api.eu.iterable.com
+            doc_section: '#step-1-find-your-api-hostname'
+    credentials:
+        apiKey:
+            type: string
+            title: API Key
+            description: An Iterable Read-only or Server-side API key from your project.
+            doc_section: '#step-2-create-an-api-key'
+
 iterate:
     display_name: Iterate
     categories:

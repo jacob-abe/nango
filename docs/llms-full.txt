@@ -16917,6 +16917,7 @@ Use these slugs to construct provider-specific docs URLs only when needed.
 | `ipstack` | ipstack | API_KEY | [docs](https://nango.dev/docs/api-integrations/ipstack.md) | [connect](https://nango.dev/docs/api-integrations/ipstack/connect.md) |  | other |
 | `ironclad` | Ironclad | OAUTH2 | [docs](https://nango.dev/docs/api-integrations/ironclad.md) | [connect](https://nango.dev/docs/api-integrations/ironclad/connect.md) |  | legal |
 | `ironclad-cc` | Ironclad (Client Credentials) | OAUTH2_CC | [docs](https://nango.dev/docs/api-integrations/ironclad-cc.md) | [connect](https://nango.dev/docs/api-integrations/ironclad-cc/connect.md) |  | legal |
+| `iterable` | Iterable | API_KEY | [docs](https://nango.dev/docs/api-integrations/iterable.md) | [connect](https://nango.dev/docs/api-integrations/iterable/connect.md) |  | marketing |
 | `iterate` | Iterate | API_KEY | [docs](https://nango.dev/docs/api-integrations/iterate.md) | [connect](https://nango.dev/docs/api-integrations/iterate/connect.md) |  | surveys |
 | `itglue` | IT Glue | API_KEY | [docs](https://nango.dev/docs/api-integrations/itglue.md) | [connect](https://nango.dev/docs/api-integrations/itglue/connect.md) |  | productivity, other |
 | `jamf` | Jamf Pro (Client Credentials) | OAUTH2_CC | [docs](https://nango.dev/docs/api-integrations/jamf.md) |  |  | other |

@@ -1783,6 +1783,7 @@
               "api-integrations/ipstack",
               "api-integrations/ironclad",
               "api-integrations/ironclad-cc",
+              "api-integrations/iterable",
               "api-integrations/iterate",
               "api-integrations/itglue",
               "api-integrations/jamf",
